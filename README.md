@@ -15,7 +15,7 @@
 | 规则集 | `rules/netflix.list` | 只含 Netflix 自有域名，不含共享云后缀和地址段 |
 | 规则集 | `rules/apns.list` | 只含 Apple 推送服务的域名和地址段 |
 | 规则集 | `rules/claude.list` | 只含 Anthropic/Claude 自有域名、专属子域和自有 ASN |
-| 规则集 | `rules/apple-intelligence.list` | Apple Intelligence、PCC 中继、地区校验及 Siri/Search 专用域名，不含共享云后缀 |
+| 规则集 | `rules/apple-intelligence.list` | Apple 智能、PCC 中继、地区校验、Siri 和搜索。也匹配 iCloud 专用代理使用的 `mask-api.icloud.com`。不含共享云后缀。 |
 | 模块 | 微博：去广告 | 开屏、信息流、个人主页、发现页、详情、评论区、消息页的广告和推广，以及弹窗引导 |
 | 模块 | 微博：界面 | 精简“我”页面、私信列表、首页直播条 |
 | 模块 | 美团外卖：去开屏广告 | 拦下开屏广告的图片和视频素材，不碰应用接口 |
