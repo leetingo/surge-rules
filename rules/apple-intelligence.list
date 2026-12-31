@@ -1,0 +1,12 @@
+# Apple Intelligence & Siri
+# Private Cloud Compute (PCC), Apple Intelligence Extensions, geo-compliance check, and Siri/Search endpoints.
+# Only Apple-owned names and Apple-dedicated third-party relay hosts. No shared cloud suffixes.
+# Surge: RULE-SET,https://raw.githubusercontent.com/leetingo/surge-rules/main/rules/apple-intelligence.list,AI,extended-matching,no-resolve
+DOMAIN,apple-relay.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,cp4.cloudflare.com
+DOMAIN,gspe1-ssl.ls.apple.com
+DOMAIN,guzzoni.apple.com
+DOMAIN,guzzoni-apple-com.v.aaplimg.com
+DOMAIN-SUFFIX,smoot.apple.com
